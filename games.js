@@ -71,7 +71,6 @@ window.GAMES = {
   "Tekken 3":                              { genre: ["Fighting"], developer: "Namco", series: "Tekken" },
   "Tekken Tag Tournament":                 { genre: ["Fighting"], developer: "Namco", series: "Tekken" },
   "Katamari Damacy":                       { genre: ["Puzzle", "Action"], developer: "Namco", series: "Katamari" },
-  "Syphon Filter":                         { genre: ["Shooter", "Stealth"], developer: "Eidetic", series: "Syphon Filter" },
   "Medal of Honor":                        { genre: ["Shooter", "FPS"], developer: "DreamWorks Interactive", series: "Medal of Honor" },
   "Medal of Honor: Allied Assault":        { genre: ["Shooter", "FPS"], developer: "2015, Inc.", series: "Medal of Honor" },
   "Tomb Raider":                           { genre: ["Action", "Action-Adventure"], developer: "Core Design", series: "Tomb Raider" },

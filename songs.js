@@ -101,7 +101,6 @@ window.SONGS = [
   {"game": "Medal of Honor", "platform": "PS1", "year": 1999, "track": "Main Theme", "videoId": "zMjPzdXDpW4", "start": 0},
   {"game": "Silent Hill", "platform": "PS1", "year": 1999, "track": "Silent Hill (Theme)", "videoId": "mdqNshgDwtQ", "start": 0},
   {"game": "Spyro 2: Ripto's Rage!", "platform": "PS1", "year": 1999, "track": "Glimmer", "videoId": "AtKutcNtdNo", "start": 0},
-  {"game": "Syphon Filter", "platform": "PS1", "year": 1999, "track": "Main Theme", "videoId": "dYXHgi0q3zk", "start": 0},
   {"game": "The Legend of Dragoon", "platform": "PS1", "year": 1999, "track": "Battle Theme", "videoId": "9Aqs67NB6iM", "start": 0},
   {"game": "Tony Hawk's Pro Skater", "platform": "PS1", "year": 1999, "track": "Superman (Goldfinger)", "videoId": "9_32ae3rYWI", "start": 0},
   {"game": "Chrono Cross", "platform": "PS1", "year": 2000, "track": "Scars of Time", "videoId": "JmfAL0qViy4", "start": 0},
