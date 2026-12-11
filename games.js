@@ -125,6 +125,7 @@ window.GAMES = {
   "Fallout 2":                             { genre: ["RPG", "CRPG"], developer: "Black Isle", series: "Fallout" },
   "The Elder Scrolls III: Morrowind":      { genre: ["RPG", "Open world"], developer: "Bethesda", series: "The Elder Scrolls" },
   "The Elder Scrolls IV: Oblivion":        { genre: ["RPG", "Open world"], developer: "Bethesda", series: "The Elder Scrolls" },
+  "Fable":                                 { genre: ["RPG", "Action RPG"], developer: "Lionhead", series: "Fable" },
   "Gothic II":                             { genre: ["RPG", "Open world"], developer: "Piranha Bytes", series: "Gothic" },
   "Freelancer":                            { genre: ["Simulation", "Space sim"], developer: "Digital Anvil", series: null },
   "The Sims":                              { genre: ["Simulation", "Life sim"], developer: "Maxis", series: "The Sims" },

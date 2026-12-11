@@ -61,6 +61,7 @@ window.SONGS = [
   {"game": "Call of Duty", "platform": "PC", "year": 2003, "track": "Main Menu Theme", "videoId": "zin-sKiTlyY", "start": 0},
   {"game": "Freelancer", "platform": "PC", "year": 2003, "track": "Liberty Space", "videoId": "Z6NlKWAaBH8", "start": 0},
   {"game": "SimCity 4", "platform": "PC", "year": 2003, "track": "By the Bay", "videoId": "rGQJ_8CvIZg", "start": 0},
+  {"game": "Fable", "platform": "PC", "year": 2004, "track": "Fable Theme (Danny Elfman)", "videoId": "w4I23yxiJq4", "start": 0},
   {"game": "Half-Life 2", "platform": "PC", "year": 2004, "track": "Triage at Dawn", "videoId": "NF1kuVwfSCA", "start": 0},
   {"game": "World of Warcraft", "platform": "PC", "year": 2004, "track": "Elwynn Forest", "videoId": "uvW-QTiZLQ0", "start": 0},
   {"game": "Civilization IV", "platform": "PC", "year": 2005, "track": "Baba Yetu", "videoId": "QJc_kwQBFIM", "start": 0},

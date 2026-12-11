@@ -218,6 +218,7 @@ $('repo-name').textContent = `${OWNER}/${REPO}`;
 let token = localStorage.getItem('rgh-admin-token') || '';
 let songs = SONGS.map(s => ({ ...s }));      // replaced by the repo's latest copy after sign-in
 let schedule = {};
+let origSongs = SONGS.map(s => ({ ...s }));   // song list as last saved, to keep past days stable
 let shas = {};                                // file path -> blob sha, needed to update files
 let dirty = { schedule: false, songs: false };
 let problems = {};                            // videoId -> YouTube error code
@@ -273,6 +274,7 @@ async function signIn() {
     const [sch, sng] = await Promise.all([readFile('schedule.json'), readFile('songs.js')]);
     schedule = sch ? JSON.parse(sch) : {};
     if (sng) songs = parseSongs(sng);
+    origSongs = songs.map(s => ({ ...s }));
     $('login').hidden = true; $('app').hidden = false;
     setupSongFilters(); renderSchedule(); renderSongs(); loadYT();
   } catch (e) {
@@ -595,15 +597,25 @@ $('save').onclick = async () => {
   $('save').disabled = true;
   $('save-status').className = 'status'; $('save-status').textContent = 'Saving…';
   try {
+    if (dirty.songs) {
+      // Adding, removing or turning off songs reshuffles automatic picks. Pin every day
+      // up to tomorrow to what players already got, so today's puzzle never changes.
+      const end = DAILY.addDays(DAILY.today(), 1);
+      for (let k = DAILY.LAUNCH; k <= end; k = DAILY.addDays(k, 1)) {
+        if (schedule[k] && songs.some(s => s.videoId === schedule[k])) continue;
+        const was = DAILY.pick(k, origSongs, schedule).song;
+        const now = songs.find(s => s.videoId === was.videoId) || songs.find(s => s.game === was.game);
+        if (now) { schedule[k] = now.videoId; dirty.schedule = true; }
+      }
+    }
     if (dirty.schedule) {
-      // Keep the file tidy: sorted, and drop days that are long gone.
-      const cutoff = DAILY.addDays(DAILY.today(), -60);
-      const clean = Object.fromEntries(Object.entries(schedule).filter(([k]) => k >= cutoff).sort(([a], [b]) => a.localeCompare(b)));
+      const clean = Object.fromEntries(Object.entries(schedule).sort(([a], [b]) => a.localeCompare(b)));
       await writeFile('schedule.json', JSON.stringify(clean, null, 2) + '\n', 'Update daily schedule (admin)');
       dirty.schedule = false;
     }
     if (dirty.songs) {
-      await writeFile('songs.js', songsFile(songs), 'Update song start times (admin)');
+      await writeFile('songs.js', songsFile(songs), 'Update songs (admin)');
+      origSongs = songs.map(s => ({ ...s }));
       dirty.songs = false;
     }
     $('save-status').textContent = 'Saved. The live site updates in about a minute.';
