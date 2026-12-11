@@ -133,5 +133,12 @@ window.GAMES = {
   "RollerCoaster Tycoon":                  { genre: ["Simulation", "Management"], developer: "Chris Sawyer", series: "RollerCoaster Tycoon" },
   "Theme Hospital":                        { genre: ["Simulation", "Management"], developer: "Bullfrog", series: null },
   "Grim Fandango":                         { genre: ["Adventure", "Point-and-click"], developer: "LucasArts", series: null },
-  "The Curse of Monkey Island":            { genre: ["Adventure", "Point-and-click"], developer: "LucasArts", series: "Monkey Island" }
+  "The Curse of Monkey Island":            { genre: ["Adventure", "Point-and-click"], developer: "LucasArts", series: "Monkey Island" },
+  "Broken Sword: The Shadow of the Templars": { genre: ["Adventure", "Point-and-click"], developer: "Revolution Software", series: "Broken Sword" },
+  "Heroes of Might and Magic":             { genre: ["Strategy", "Turn-based strategy"], developer: "New World Computing", series: "Might and Magic" },
+  "Heroes of Might and Magic II":          { genre: ["Strategy", "Turn-based strategy"], developer: "New World Computing", series: "Might and Magic" },
+  "Dungeon Keeper":                        { genre: ["Strategy", "Dungeon management"], developer: "Bullfrog", series: "Dungeon Keeper" },
+  "Black & White":                         { genre: ["Strategy", "God game"], developer: "Lionhead", series: "Black & White" },
+  "Commandos: Behind Enemy Lines":         { genre: ["Strategy", "Real-time tactics"], developer: "Pyro Studios", series: "Commandos" },
+  "Baldur's Gate":                         { genre: ["RPG", "CRPG"], developer: "BioWare", series: "Baldur's Gate" },
 };
