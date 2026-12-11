@@ -9,7 +9,7 @@ window.SONGS = [
   {"game": "Mike Tyson's Punch-Out!!", "platform": "NES", "year": 1987, "track": "Fight Theme", "videoId": "VE8vKLEK6A8", "start": 0},
   {"game": "Zelda II: The Adventure of Link", "platform": "NES", "year": 1987, "track": "Palace Theme", "videoId": "q1UrT4piW-U", "start": 0},
   {"game": "Contra", "platform": "NES", "year": 1988, "track": "Jungle (Stage 1)", "videoId": "LpRnFfxlmzg", "start": 0},
-  {"game": "Mega Man 2", "platform": "NES", "year": 1988, "track": "Dr. Wily Stage 1", "videoId": "MR-PQRKvDhk", "start": 0},
+  {"game": "Mega Man 2", "platform": "NES", "year": 1988, "track": "Dr. Wily Stage 1", "videoId": "eELMoAwkqd0", "start": 0},
   {"game": "Ninja Gaiden", "platform": "NES", "year": 1988, "track": "Act 1", "videoId": "CRpcMlFYjZg", "start": 0},
   {"game": "Super Mario Bros. 2", "platform": "NES", "year": 1988, "track": "Overworld Theme", "videoId": "ua8hg-3KYBA", "start": 0},
   {"game": "Super Mario Bros. 3", "platform": "NES", "year": 1988, "track": "Overworld Theme 1", "videoId": "Qd78OMGLkVA", "start": 0},
