@@ -13,7 +13,7 @@ window.SONGS = [
   {"game": "Ninja Gaiden", "platform": "NES", "year": 1988, "track": "Act 1", "videoId": "CRpcMlFYjZg", "start": 0},
   {"game": "Super Mario Bros. 2", "platform": "NES", "year": 1988, "track": "Overworld Theme", "videoId": "ua8hg-3KYBA", "start": 0},
   {"game": "Super Mario Bros. 3", "platform": "NES", "year": 1988, "track": "Overworld Theme 1", "videoId": "Qd78OMGLkVA", "start": 0},
-  {"game": "DuckTales", "platform": "NES", "year": 1989, "track": "The Moon", "videoId": "Df3LukgB3UQ", "start": 0},
+  {"game": "DuckTales", "platform": "NES", "year": 1989, "track": "The Moon", "videoId": "KF32DRg9opA", "start": 0},
   {"game": "Teenage Mutant Ninja Turtles", "platform": "NES", "year": 1989, "track": "Overworld 1", "videoId": "OGIIo1vPvGc", "start": 0},
   {"game": "Tetris", "platform": "NES", "year": 1989, "track": "Music A", "videoId": "hG9mqZdVHcg", "start": 0},
   {"game": "Dr. Mario", "platform": "NES", "year": 1990, "track": "Fever", "videoId": "xYK2gvCH-OA", "start": 0},
